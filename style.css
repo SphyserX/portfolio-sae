@@ -3,188 +3,293 @@
 
 /* Page entière */
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f2f2f2;
-    color: #222222;
-    margin: 0;
+    font-family: Arial, Helvetica, sans-serif; /* police du site, si Arial n'existe pas on prend Helvetica puis une police sans empattement */
+    background-color: #f2f2f2; /* gris tres clair derriere le bloc blanc */
+    color: #222222; /* couleur du texte, presque noir */
+    margin: 0; /* enleve la marge que le navigateur met par defaut autour de la page */
 }
 
 /* Bloc central de 900px */
 .container {
-    width: 900px;
-    margin: 0 auto;
+    width: 900px; /* largeur fixe du contenu sur ordinateur */
+    margin: 0 auto; /* 0 en haut et en bas, auto sur les cotes = centre le bloc */
 }
 
 /* En-tête avec le nom et le menu */
 header {
-    background-color: #031975;
-    color: white;
-    padding: 15px 0;
+    background-color: #031975; /* bleu fonce du bandeau */
+    color: white; /* texte blanc pour qu'il se voie sur le bleu */
+    padding: 15px 0; /* espace a l'interieur : 15px en haut et en bas */
 }
 
 header p {
-    color: #cfdbe6;
+    color: #cfdbe6; /* bleu tres clair pour le sous-titre, moins voyant que le nom */
 }
 
 /* Menu : les liens sont les uns à côté des autres */
 nav ul {
-    list-style: none;
-    padding: 0;
+    list-style: none; /* enleve les puces de la liste */
+    padding: 0; /* enleve le decalage a gauche de la liste */
 }
 
 nav li {
-    display: inline;
-    margin-right: 15px;
+    display: inline; /* les elements de la liste se mettent sur la meme ligne */
+    margin-right: 15px; /* espace entre deux liens */
 }
 
 nav a {
-    color: white;
-    text-decoration: none;
+    color: white; /* liens en blanc au lieu du bleu par defaut */
+    text-decoration: none; /* enleve le soulignement */
 }
 
 nav a:hover {
-    text-decoration: underline;
+    text-decoration: underline; /* le lien se souligne quand la souris passe dessus */
 }
 
 /* Lien de la page actuelle */
 nav a.active {
-    color: #e8a33d;
-    font-weight: bold;
+    color: #e8a33d; /* orange pour montrer sur quelle page on est */
+    font-weight: bold; /* en gras */
 }
 
 /* Contenu de la page */
 main {
-    background-color: white;
-    padding: 10px 30px 20px 30px;
-    margin-top: 20px;
-    margin-bottom: 20px;
+    background-color: white; /* le contenu est sur un fond blanc */
+    padding: 10px 30px 20px 30px; /* espace interieur : haut droite bas gauche */
+    margin-top: 20px; /* espace entre le bandeau et le contenu */
+    margin-bottom: 20px; /* espace entre le contenu et le pied de page */
 }
 
 figure {
-    margin: 0 0 20px 0;
+    margin: 0 0 20px 0; /* enleve la marge par defaut et garde juste 20px en dessous */
 }
 
 iframe {
-    display: block;
-    margin-bottom: 20px;
+    display: block; /* la video youtube prend sa propre ligne */
+    margin-bottom: 20px; /* espace sous la video */
 }
 
 h2 {
-    color: #1f3b57;
-    border-bottom: 2px solid #e8a33d;
+    color: #1f3b57; /* bleu fonce pour les grands titres */
+    border-bottom: 2px solid #e8a33d; /* trait orange sous le titre */
 }
 
 h3 {
-    color: #35587a;
-    font-size: 20px;
+    color: #35587a; /* bleu un peu plus clair pour les sous-titres */
+    font-size: 20px; /* taille des sous-titres */
 }
 
 figcaption {
-    font-size: 14px;
-    font-style: italic;
+    font-size: 14px; /* legende plus petite que le texte normal */
+    font-style: italic; /* legende en italique */
 }
 
 /* Date dans le CV */
 .cv-date {
-    font-weight: bold;
+    font-weight: bold; /* la date est en gras */
 }
 
 /* Livres et films : image à gauche du texte */
 .favourite {
-    overflow: hidden;
-    margin-bottom: 20px;
+    overflow: hidden; /* le bloc englobe bien l'image flottante, sinon le bloc suivant remonte a cote */
+    margin-bottom: 20px; /* espace entre deux livres / films */
 }
 
 .favourite img {
-    float: left;
-    width: 150px;
-    height: auto;
-    margin-right: 20px;
+    float: left; /* l'image se met a gauche et le texte passe a sa droite */
+    width: 150px; /* toutes les images ont la meme largeur */
+    height: auto; /* la hauteur suit la largeur pour ne pas deformer l'image */
+    margin-right: 20px; /* espace entre l'image et le texte */
     /* cadre autour des images, meme bleu que le header */
-    border: 3px solid #031975;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    transition: 0.3s;
+    border: 3px solid #031975; /* bordure bleue de 3px */
+    border-radius: 8px; /* coins arrondis */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* ombre legere en dessous : decalage x, decalage y, flou, couleur transparente */
+    transition: 0.3s; /* les changements au survol se font en 0.3 seconde au lieu d'un coup */
 }
 
 /* le texte reste a droite de l'image meme si l'image est petite */
 .favourite p {
-    overflow: hidden;
+    overflow: hidden; /* le paragraphe ne passe pas sous l'image quand il est plus long qu'elle */
 }
 
 /* quand on passe la souris sur une image elle grossit un peu */
 .favourite img:hover {
-    transform: scale(1.05);
-    border-color: #e8a33d;
+    transform: scale(1.05); /* agrandit l'image de 5% */
+    border-color: #e8a33d; /* la bordure devient orange */
 }
 
 /* Pied de page */
 footer {
-    text-align: center;
-    font-size: 14px;
-    color: #555555;
-    padding-bottom: 20px;
+    text-align: center; /* texte centre */
+    font-size: 14px; /* plus petit que le texte normal */
+    color: #555555; /* gris pour etre discret */
+    padding-bottom: 20px; /* espace en bas de la page */
 }
 
 
 .jump {
-    display : block;
-    width: 300px;
-    height: auto;
-    margin: 0 auto 20px auto;
+    display : block; /* la photo prend sa propre ligne */
+    width: 300px; /* largeur de la photo du saut */
+    height: auto; /* garde les proportions */
+    margin: 0 auto 20px auto; /* centre la photo et met 20px en dessous */
 
 }
 
 /* photo du saut : meme cadre que les livres */
 .jump img {
-    width: 100%;
-    height: auto;
-    border: 3px solid #031975;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    width: 100%; /* l'image remplit toute la largeur de la figure (300px) */
+    height: auto; /* garde les proportions */
+    border: 3px solid #031975; /* meme bordure bleue que les livres */
+    border-radius: 8px; /* coins arrondis */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* meme ombre que les livres */
 }
 
 .jump figcaption {
-    text-align: center;
+    text-align: center; /* legende centree sous la photo */
 }
 
 /* les images et videos ne depassent plus de l'ecran */
 img, video, iframe {
-    max-width: 100%;
+    max-width: 100%; /* jamais plus large que le bloc qui les contient */
 }
-iframe { height: auto; aspect-ratio: 16 / 9; }
+iframe { height: auto; aspect-ratio: 16 / 9; } /* la video youtube garde le format 16/9 quand elle retrecit */
 
 /* Responsive : pour les petits ecrans (telephone) */
-@media (max-width: 950px) {
+@media (max-width: 950px) { /* tout ce qui est dans ce bloc s'applique seulement si l'ecran fait moins de 950px */
 
     .container {
-        width: auto;
-        margin-left: 10px;
-        margin-right: 10px;
+        width: auto; /* le bloc prend la largeur de l'ecran au lieu de 900px */
+        margin-left: 10px; /* petite marge a gauche */
+        margin-right: 10px; /* petite marge a droite */
     }
 
     main {
-        padding: 10px 15px;
+        padding: 10px 15px; /* moins d'espace interieur sur petit ecran */
     }
 
     /* le menu passe sur plusieurs lignes au lieu de deborder */
     nav li {
-        display: inline-block;
-        margin-bottom: 8px;
+        display: inline-block; /* comme inline mais on peut mettre une marge en bas */
+        margin-bottom: 8px; /* espace entre les lignes du menu */
     }
 
     /* sur telephone l'image passe au dessus du texte */
     .favourite img {
-        float: none;
-        display: block;
-        margin: 0 auto 10px auto;
+        float: none; /* l'image ne flotte plus a gauche */
+        display: block; /* elle prend sa propre ligne */
+        margin: 0 auto 10px auto; /* centree avec 10px en dessous */
     }
 }
 
 /* la carte cliquable de la cathedrale ne doit pas etre retrecie sinon les zones (area) ne tombent plus au bon endroit, donc on fait defiler l'image */
 .cathedral {
-    overflow-x: auto;
+    overflow-x: auto; /* si l'image est trop large, une barre de defilement horizontale apparait */
 }
 .cathedral img {
-    max-width: none;
+    max-width: none; /* annule le max-width: 100% pour cette image */
+}
+/* ===== Page CV ===== */
+
+/* 2 colonnes : la gauche prend 1 part et la droite 2 parts */
+.cv-colonnes {
+    display: grid; /* active la grille */
+    grid-template-columns: 1fr 2fr; /* 2 colonnes : 1 part a gauche (1/3) et 2 parts a droite (2/3) */
+    gap: 40px; /* espace entre les 2 colonnes */
+}
+
+/* sur la page CV le trait orange est seulement sous le titre et pas sur toute la largeur */
+.cv-colonnes h3 {
+    display: inline-block; /* le titre prend seulement la largeur de son texte, donc la bordure aussi */
+    border-bottom: 3px solid #e8a33d; /* trait orange sous le titre */
+    text-transform: uppercase; /* met le titre en majuscules */
+    font-size: 17px; /* un peu plus petit car les majuscules prennent plus de place */
+    letter-spacing: 0.5px; /* espace un peu les lettres */
+}
+
+.cv-colonnes ul { padding-left: 20px; } /* decalage des listes a puces */
+
+/* un fin trait gris separe deux experiences */
+.cv-item {
+    border-bottom: 1px solid #dddddd; /* trait gris clair sous chaque experience */
+    padding-bottom: 10px; /* espace entre le texte et le trait */
+    margin-bottom: 15px; /* espace entre le trait et l'experience suivante */
+}
+
+.cv-item:last-child {
+    border-bottom: none; /* pas de trait sous la derniere experience de la section */
+}
+
+/* la date est en orange pour la reperer vite */
+.cv-item .cv-date {
+    color: #a35f00; /* orange plus fonce que celui du menu pour bien se lire sur le blanc */
+}
+
+.cv-item p {
+    margin: 5px 0; /* moins d'espace au dessus et en dessous des paragraphes */
+}
+
+/* les competences et centres d'interet en petites etiquettes */
+.etiquettes {
+    list-style: none; /* enleve les puces */
+    padding-left: 0 !important; /* enleve le decalage, !important car .cv-colonnes ul en met un */
+}
+.etiquettes li {
+    display: inline-block; /* les etiquettes se mettent les unes a cote des autres */
+    background-color: #031975; /* fond bleu */
+    color: white; /* texte blanc */
+    padding: 5px 10px; /* espace autour du texte dans l'etiquette */
+    margin: 0 5px 8px 0; /* espace a droite et en dessous de chaque etiquette */
+    border-radius: 4px; /* coins un peu arrondis */
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2); /* petite ombre */
+    font-size: 14px; /* texte plus petit */
+}
+
+/* sur telephone on repasse sur 1 seule colonne */
+@media (max-width: 700px) { /* seulement si l'ecran fait moins de 700px */
+    .cv-colonnes {
+        grid-template-columns: 1fr; /* une seule colonne */
+        gap: 0; /* plus besoin d'espace entre colonnes */
+    }
+}
+
+
+/* ===== Essai : nouveaux boutons pour le menu (modele "button-53") ===== */
+/* pour revenir a l'ancien menu il suffit de supprimer ce bloc */
+
+nav a {
+    display: inline-block; /* le lien devient un bouton avec une largeur et une hauteur */
+    position: relative; /* sert de repere pour le cadre blanc (::after) */
+    background-color: white; /* fond blanc */
+    color: #031975; /* texte du meme bleu que le bandeau */
+    font-weight: 700; /* texte en gras */
+    padding: 6px 16px; /* espace autour du texte dans le bouton */
+    margin: 6px 4px; /* espace entre les boutons */
+    transform: rotate(-2deg); /* le bouton est un peu penche */
+}
+
+/* le cadre blanc decale derriere le bouton */
+nav a::after {
+    content: ''; /* obligatoire pour que ::after s'affiche, meme vide */
+    position: absolute; /* place par rapport au bouton */
+    border: 1px solid white; /* cadre blanc fin, il se voit bien sur le bleu */
+    bottom: 4px; /* decale le cadre de 4px vers le haut */
+    left: 4px; /* et de 4px vers la droite */
+    width: calc(100% - 1px); /* meme largeur que le bouton */
+    height: calc(100% - 1px); /* meme hauteur que le bouton */
+}
+
+/* au survol le cadre se rapproche du bouton */
+nav a:hover::after {
+    bottom: 2px;
+    left: 2px;
+}
+
+nav a:hover {
+    text-decoration: none; /* pas de soulignement sur les boutons */
+}
+
+/* le bouton de la page actuelle est orange */
+nav a.active {
+    background-color: #e8a33d; /* fond orange */
+    color: #000000; /* texte noir */
 }
