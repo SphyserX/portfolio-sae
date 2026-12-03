@@ -100,6 +100,22 @@ figcaption {
     width: 150px;
     height: auto;
     margin-right: 20px;
+    /* cadre autour des images, meme bleu que le header */
+    border: 3px solid #031975;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+/* le texte reste a droite de l'image meme si l'image est petite */
+.favourite p {
+    overflow: hidden;
+}
+
+/* quand on passe la souris sur une image elle grossit un peu */
+.favourite img:hover {
+    transform: scale(1.05);
+    border-color: #e8a33d;
 }
 
 /* Pied de page */
@@ -116,5 +132,59 @@ footer {
     width: 300px;
     height: auto;
     margin: 0 auto 20px auto;
-    
+
+}
+
+/* photo du saut : meme cadre que les livres */
+.jump img {
+    width: 100%;
+    height: auto;
+    border: 3px solid #031975;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.jump figcaption {
+    text-align: center;
+}
+
+/* les images et videos ne depassent plus de l'ecran */
+img, video, iframe {
+    max-width: 100%;
+}
+iframe { height: auto; aspect-ratio: 16 / 9; }
+
+/* Responsive : pour les petits ecrans (telephone) */
+@media (max-width: 950px) {
+
+    .container {
+        width: auto;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    main {
+        padding: 10px 15px;
+    }
+
+    /* le menu passe sur plusieurs lignes au lieu de deborder */
+    nav li {
+        display: inline-block;
+        margin-bottom: 8px;
+    }
+
+    /* sur telephone l'image passe au dessus du texte */
+    .favourite img {
+        float: none;
+        display: block;
+        margin: 0 auto 10px auto;
+    }
+}
+
+/* la carte cliquable de la cathedrale ne doit pas etre retrecie sinon les zones (area) ne tombent plus au bon endroit, donc on fait defiler l'image */
+.cathedral {
+    overflow-x: auto;
+}
+.cathedral img {
+    max-width: none;
 }
