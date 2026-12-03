@@ -9,7 +9,7 @@
     <script defer src="https://stats.mctechweb.fr/m.js" data-website-id="d2b05bfd-096a-4dcc-b254-f6449d0ecd71"></script>
 </head>
 <body>
-    <!-- En-tête et menu : identiques sur toutes les pages -->
+    <!-- header + menu, pareil partout -->
     <header id="top">
         <div class="container">
             <h1><img class="logo" src="images/logo.svg" alt="" width="56" height="56"> Mathieu Chapron</h1>
@@ -34,7 +34,7 @@
             Listen to my short audio presentation (less than 2 minutes):
         </p>
 
-        <!-- Fichier audio avec la balise HTML5 audio -->
+        <!--audio-->
         <audio controls preload="metadata">
             <source src="audio/town.mp3" type="audio/mpeg">
             Your browser does not support the audio element.
@@ -48,27 +48,27 @@
             to learn more about them.
         </p>
 
-        <!-- Image cliquable avec plusieurs zones (balises map et area) -->
+        <!--  image cliquable (map + area)-->
         <div class="cathedral">
             <img src="images/cathedral.jpg" alt="West front of Bourges cathedral with its five portals"
                  width="720" height="389" usemap="#cathedral-map">
         </div>
         <map name="cathedral-map">
-            <!-- Zone 1 : la rosace au-dessus du portail central -->
+            <!-- zone 1 : rosace -->
             <area shape="circle" coords="364,122,30"
-                  href="https://en.wikipedia.org/wiki/Rose_window" alt="The rose window">
-            <!-- Zone 2 : le portail central du Jugement dernier -->
+                  href="https://en.wikipedia.org/wiki/Rose_window" target="_blank" rel="noopener" alt="The rose window">
+            <!--Zone 2 : portail central-->
             <area shape="rect" coords="255,161,473,371"
-                  href="https://en.wikipedia.org/wiki/Last_Judgment" alt="The central portal of the Last Judgement">
-            <!-- Zone 3 : la tour nord, à gauche -->
+                  href="https://en.wikipedia.org/wiki/Last_Judgment" target="_blank" rel="noopener" alt="The central portal of the Last Judgement">
+            <!-- zone 3: tour nord-->
             <area shape="rect" coords="0,0,120,128"
-                  href="https://en.wikipedia.org/wiki/Bourges_Cathedral" alt="The north tower">
-            <!-- Zone 4 : la tour sud, à droite -->
+                  href="https://en.wikipedia.org/wiki/Bourges_Cathedral" target="_blank" rel="noopener" alt="The north tower">
+            <!-- Zone 4 : tour sud  -->
             <area shape="rect" coords="585,0,720,150"
-                  href="https://en.wikipedia.org/wiki/Bourges_Cathedral" alt="The south tower">
-            <!-- Zone 5 : les portails latéraux en bas à gauche -->
+                  href="https://en.wikipedia.org/wiki/Bourges_Cathedral" target="_blank" rel="noopener" alt="The south tower">
+            <!--zone 5 : portails lateraux -->
             <area shape="rect" coords="0,190,250,371"
-                  href="https://en.wikipedia.org/wiki/Gothic_architecture" alt="The side portals, in Gothic style">
+                  href="https://en.wikipedia.org/wiki/Gothic_architecture" target="_blank" rel="noopener" alt="The side portals, in Gothic style">
         </map>
 
         <h3>Other places to visit</h3>
@@ -82,7 +82,7 @@
     <footer>
         <p>Photo of the cathedral: Benjamin Smith, Wikimedia Commons, licence CC BY-SA 4.0.</p>
         <p>&copy; 2026 Mathieu Chapron - SAE 14, BUT R&amp;T, IUT de Vélizy</p>
-        <!-- Lien d'ancre pour revenir en haut de la page -->
+        <!-- lien retour en haut -->
         <p><a href="#top">Back to top</a></p>
     </footer>
 </body>

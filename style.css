@@ -299,7 +299,7 @@ nav a.active {
     width: 150px;
     height: auto;
     margin-bottom: 20px;
-    border: 3px solid #031975;
+    border: 0px solid #031975; /*retirer tempo*/
     border-radius: 50%;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
