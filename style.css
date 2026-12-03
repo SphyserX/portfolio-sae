@@ -1,0 +1,120 @@
+@charset "UTF-8";
+/* Feuille de style commune à toutes les pages du site - SAE 14 */
+
+/* Page entière */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #222222;
+    margin: 0;
+}
+
+/* Bloc central de 900px */
+.container {
+    width: 900px;
+    margin: 0 auto;
+}
+
+/* En-tête avec le nom et le menu */
+header {
+    background-color: #031975;
+    color: white;
+    padding: 15px 0;
+}
+
+header p {
+    color: #cfdbe6;
+}
+
+/* Menu : les liens sont les uns à côté des autres */
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Lien de la page actuelle */
+nav a.active {
+    color: #e8a33d;
+    font-weight: bold;
+}
+
+/* Contenu de la page */
+main {
+    background-color: white;
+    padding: 10px 30px 20px 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+figure {
+    margin: 0 0 20px 0;
+}
+
+iframe {
+    display: block;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #1f3b57;
+    border-bottom: 2px solid #e8a33d;
+}
+
+h3 {
+    color: #35587a;
+    font-size: 20px;
+}
+
+figcaption {
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* Date dans le CV */
+.cv-date {
+    font-weight: bold;
+}
+
+/* Livres et films : image à gauche du texte */
+.favourite {
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.favourite img {
+    float: left;
+    width: 150px;
+    height: auto;
+    margin-right: 20px;
+}
+
+/* Pied de page */
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #555555;
+    padding-bottom: 20px;
+}
+
+
+.jump {
+    display : block;
+    width: 300px;
+    height: auto;
+    margin: 0 auto 20px auto;
+    
+}

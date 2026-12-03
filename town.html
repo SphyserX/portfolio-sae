@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mathieu Chapron - My town</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- En-tête et menu : identiques sur toutes les pages -->
+    <header>
+        <div class="container">
+            <h1>Mathieu Chapron</h1>
+            <p>First-year student in Networks and Telecommunications</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cv.html">My CV</a></li>
+                    <li><a href="interests.html">My interests</a></li>
+                    <li><a href="books_film.html">Books &amp; films</a></li>
+                    <li><a href="town.html" class="active">My town</a></li>
+                    <li><a href="iut.html">The IUT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>An introduction to my town: Bourges</h2>
+        <p>
+            I come from Bourges, a town of about 64,000 inhabitants in the centre of France.
+            Listen to my short audio presentation (less than 2 minutes):
+        </p>
+
+        <!-- Fichier audio avec la balise HTML5 audio -->
+        <audio controls preload="metadata">
+            <source src="audio/town.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+            You can <a href="audio/town.mp3">download the audio file</a> instead.
+        </audio>
+
+        <h3>The cathedral</h3>
+        <p>
+            The most famous monument of Bourges is the Saint-Étienne cathedral. It has been on the
+            UNESCO World Heritage list since 1992. <strong>Click on the different parts of the picture</strong>
+            to learn more about them.
+        </p>
+
+        <!-- Image cliquable avec plusieurs zones (balises map et area) -->
+        <div>
+            <img src="images/cathedral.jpg" alt="West front of Bourges cathedral with its five portals"
+                 width="720" height="389" usemap="#cathedral-map">
+        </div>
+        <map name="cathedral-map">
+            <!-- Zone 1 : la rosace au-dessus du portail central -->
+            <area shape="circle" coords="364,122,30"
+                  href="https://en.wikipedia.org/wiki/Rose_window" alt="The rose window">
+            <!-- Zone 2 : le portail central du Jugement dernier -->
+            <area shape="rect" coords="255,161,473,371"
+                  href="https://en.wikipedia.org/wiki/Last_Judgment" alt="The central portal of the Last Judgement">
+            <!-- Zone 3 : la tour nord, à gauche -->
+            <area shape="rect" coords="0,0,120,128"
+                  href="https://en.wikipedia.org/wiki/Bourges_Cathedral" alt="The north tower">
+            <!-- Zone 4 : la tour sud, à droite -->
+            <area shape="rect" coords="585,0,720,150"
+                  href="https://en.wikipedia.org/wiki/Bourges_Cathedral" alt="The south tower">
+            <!-- Zone 5 : les portails latéraux en bas à gauche -->
+            <area shape="rect" coords="0,190,250,371"
+                  href="https://en.wikipedia.org/wiki/Gothic_architecture" alt="The side portals, in Gothic style">
+        </map>
+
+        <h3>Other places to visit</h3>
+        <ul>
+            <li>The <strong>Palais Jacques-Cœur</strong>, a beautiful medieval palace.</li>
+            <li>The <strong>Marais de Bourges</strong>, gardens on the water, perfect for a walk or a bike ride.</li>
+            <li>The <strong>Printemps de Bourges</strong>, a famous music festival every April.</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>Photo of the cathedral: Benjamin Smith, Wikimedia Commons, licence CC BY-SA 4.0.</p>
+        <p>&copy; 2026 Mathieu Chapron - SAE 14, BUT R&amp;T, IUT de Vélizy</p>
+    </footer>
+</body>
+</html>
