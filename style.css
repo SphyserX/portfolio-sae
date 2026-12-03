@@ -180,6 +180,8 @@ iframe { height: auto; aspect-ratio: 16 / 9; } /* garde le 16/9 */
     overflow-x: auto;
 }
 .cathedral img {
+    display: block; /* l'image est inline par defaut, margin auto ne la centre pas */
+    margin: 0 auto;
     max-width: none;
 }
 
