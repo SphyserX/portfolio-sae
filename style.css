@@ -321,26 +321,3 @@ nav a.active {
     border-radius: 50%; /* photo ronde */
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* meme ombre que les autres images */
 }
-
-/* ===== Tableau des livres et films ===== */
-table {
-    width: 100%; /* le tableau prend toute la largeur du contenu */
-    border-collapse: collapse; /* une seule bordure entre deux cellules */
-    margin-bottom: 20px; /* espace sous le tableau */
-}
-
-caption {
-    font-weight: bold; /* le titre du tableau ressort */
-    margin-bottom: 8px; /* espace entre le titre et le tableau */
-}
-
-th, td {
-    border: 1px solid #dddddd; /* fin trait gris autour de chaque cellule */
-    padding: 8px 12px; /* espace dans les cellules */
-    text-align: left; /* texte aligne a gauche */
-}
-
-thead th {
-    background-color: #031975; /* en-tete bleu comme le bandeau */
-    color: white; /* texte blanc sur le bleu */
-}
