@@ -6,6 +6,7 @@
     <title>Mathieu Chapron - The IUT</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <script defer src="player.js"></script>
     <script defer src="https://stats.mctechweb.fr/m.js" data-website-id="d2b05bfd-096a-4dcc-b254-f6449d0ecd71"></script>
   </head>
   <body>
@@ -34,22 +35,23 @@
         I want to do after my BUT.
       </p>
 
-      <!--  video youtube (iframe) -->
+      <!-- video sur mon serveur PeerTube (iframe), player.js met mon lecteur si le serveur ne repond pas -->
       <iframe
+        id="iut-video"
         width="560"
         height="315"
-        src="https://www.youtube.com/embed/g5qdogWTpD4"
-        title="Presentation of the IUT de Vélizy (YouTube video)"
-        allow="
-          accelerometer;
-          encrypted-media;
-          gyroscope;
-          picture-in-picture;
-          web-share;
-        "
-        referrerpolicy="strict-origin-when-cross-origin"
+        src="https://video.mctechweb.fr/videos/embed/dd6abd88-69f2-4c2d-b029-7c5a60c9c904?p2p=0&amp;peertubeLink=0&amp;warningTitle=0"
+        data-check="https://video.mctechweb.fr/api/v1/videos/dd6abd88-69f2-4c2d-b029-7c5a60c9c904"
+        title="Presentation of the IUT de Vélizy (video)"
+        allow="fullscreen; picture-in-picture"
         allowfullscreen
       ></iframe>
+      <p>
+        If the player does not work, you can
+        <a href="videos/iut.mp4">download the video</a>.
+        Temporary video: <a href="https://commons.wikimedia.org/wiki/File:Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm" target="_blank" rel="noopener">Caminandes 3</a>
+        (Blender Foundation, CC BY 3.0).
+      </p>
 
       <figure>
         <img

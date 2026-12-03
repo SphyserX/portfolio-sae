@@ -150,6 +150,19 @@ img, video, iframe {
 }
 iframe { height: auto; aspect-ratio: 16 / 9; } /* garde le 16/9 */
 
+/* page du lecteur (dans l'iframe) : la video remplit le cadre */
+body.player {
+    background-color: black;
+    color: white;
+}
+
+.player video {
+    display: block;
+    width: 100%;
+    height: 100vh;
+    object-fit: contain; /* pas de deformation */
+}
+
 /* Responsive */
 @media (max-width: 950px) {
 
