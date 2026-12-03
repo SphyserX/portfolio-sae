@@ -2,7 +2,11 @@
 const frame = document.getElementById("iut-video");
 
 // pas de reponse au bout de 4 secondes = serveur indisponible
-fetch(frame.dataset.check, { signal: AbortSignal.timeout(4000) })
+// (AbortController marche aussi sur les navigateurs plus anciens)
+const controller = new AbortController();
+setTimeout(() => controller.abort(), 4000);
+
+fetch(frame.dataset.check, { signal: controller.signal })
   .then((response) => {
     // erreur 404, 500... : la video n'est pas disponible
     if (!response.ok) {
