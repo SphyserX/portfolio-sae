@@ -7,6 +7,7 @@ body {
     background-color: #f2f2f2; /* gris tres clair derriere le bloc blanc */
     color: #222222; /* couleur du texte, presque noir */
     margin: 0; /* enleve la marge que le navigateur met par defaut autour de la page */
+    font-size: 1rem; /* taille de base du texte : 1rem = la taille choisie dans le navigateur, plus accessible que des px */
 }
 
 /* Bloc central de 900px */
@@ -27,8 +28,9 @@ header p {
 }
 
 /* Menu : les liens sont les uns à côté des autres */
-nav ul {
+#menu {
     list-style: none; /* enleve les puces de la liste */
+    margin: 0; /* enleve la marge par defaut de la liste */
     padding: 0; /* enleve le decalage a gauche de la liste */
 }
 
@@ -76,11 +78,11 @@ h2 {
 
 h3 {
     color: #35587a; /* bleu un peu plus clair pour les sous-titres */
-    font-size: 20px; /* taille des sous-titres */
+    font-size: 1.25rem; /* taille des sous-titres (20px) */
 }
 
 figcaption {
-    font-size: 14px; /* legende plus petite que le texte normal */
+    font-size: 0.875rem; /* legende plus petite que le texte normal (14px) */
     font-style: italic; /* legende en italique */
 }
 
@@ -121,7 +123,7 @@ figcaption {
 /* Pied de page */
 footer {
     text-align: center; /* texte centre */
-    font-size: 14px; /* plus petit que le texte normal */
+    font-size: 0.875rem; /* plus petit que le texte normal (14px) */
     color: #555555; /* gris pour etre discret */
     padding-bottom: 20px; /* espace en bas de la page */
 }
@@ -202,7 +204,7 @@ iframe { height: auto; aspect-ratio: 16 / 9; } /* la video youtube garde le form
     display: inline-block; /* le titre prend seulement la largeur de son texte, donc la bordure aussi */
     border-bottom: 3px solid #e8a33d; /* trait orange sous le titre */
     text-transform: uppercase; /* met le titre en majuscules */
-    font-size: 17px; /* un peu plus petit car les majuscules prennent plus de place */
+    font-size: 1.0625rem; /* un peu plus petit car les majuscules prennent plus de place (17px) */
     letter-spacing: 0.5px; /* espace un peu les lettres */
 }
 
@@ -241,7 +243,7 @@ iframe { height: auto; aspect-ratio: 16 / 9; } /* la video youtube garde le form
     margin: 0 5px 8px 0; /* espace a droite et en dessous de chaque etiquette */
     border-radius: 4px; /* coins un peu arrondis */
     box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2); /* petite ombre */
-    font-size: 14px; /* texte plus petit */
+    font-size: 0.875rem; /* texte plus petit (14px) */
 }
 
 /* sur telephone on repasse sur 1 seule colonne */
@@ -265,6 +267,8 @@ nav a {
     padding: 6px 16px; /* espace autour du texte dans le bouton */
     margin: 6px 4px; /* espace entre les boutons */
     transform: rotate(-2deg); /* le bouton est un peu penche */
+    border-radius: 6px; /* coins arrondis */
+    transition: background-color 0.3s ease, transform 0.1s ease; /* le changement de fond et d'inclinaison se fait en douceur */
 }
 
 /* le cadre blanc decale derriere le bouton */
@@ -286,10 +290,57 @@ nav a:hover::after {
 
 nav a:hover {
     text-decoration: none; /* pas de soulignement sur les boutons */
+    background-color: #cfdbe6; /* fond bleu clair au survol */
+}
+
+/* au moment du clic le bouton retrecit tres legerement */
+nav a:active {
+    transform: rotate(-2deg) scale(0.95);
+}
+
+/* navigation au clavier : contour orange bien visible */
+nav a:focus {
+    outline: 3px solid #e8a33d;
+    outline-offset: 3px;
 }
 
 /* le bouton de la page actuelle est orange */
 nav a.active {
     background-color: #e8a33d; /* fond orange */
     color: #000000; /* texte noir */
+}
+
+
+/* ===== Photo de profil du CV ===== */
+.profile {
+    display: block; /* la photo prend sa propre ligne */
+    width: 150px; /* taille de la photo */
+    height: auto; /* garde les proportions */
+    margin-bottom: 20px; /* espace sous la photo */
+    border: 3px solid #031975; /* meme cadre bleu que les autres images */
+    border-radius: 50%; /* photo ronde */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* meme ombre que les autres images */
+}
+
+/* ===== Tableau des livres et films ===== */
+table {
+    width: 100%; /* le tableau prend toute la largeur du contenu */
+    border-collapse: collapse; /* une seule bordure entre deux cellules */
+    margin-bottom: 20px; /* espace sous le tableau */
+}
+
+caption {
+    font-weight: bold; /* le titre du tableau ressort */
+    margin-bottom: 8px; /* espace entre le titre et le tableau */
+}
+
+th, td {
+    border: 1px solid #dddddd; /* fin trait gris autour de chaque cellule */
+    padding: 8px 12px; /* espace dans les cellules */
+    text-align: left; /* texte aligne a gauche */
+}
+
+thead th {
+    background-color: #031975; /* en-tete bleu comme le bandeau */
+    color: white; /* texte blanc sur le bleu */
 }

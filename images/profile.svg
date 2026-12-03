@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150">
+  <!-- Avatar par défaut : fond gris clair et silhouette grise -->
+  <rect width="150" height="150" fill="#dbdbdb"/>
+  <circle cx="75" cy="58" r="26" fill="#a8a8a8"/>
+  <path d="M25 150 C25 108 50 94 75 94 C100 94 125 108 125 150 Z" fill="#a8a8a8"/>
+</svg>

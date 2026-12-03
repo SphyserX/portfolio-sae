@@ -9,12 +9,12 @@
 </head>
 <body>
     <!-- En-tête et menu : identiques sur toutes les pages -->
-    <header>
+    <header id="top">
         <div class="container">
             <h1>Mathieu Chapron</h1>
             <p>First-year student in Networks and Telecommunications</p>
             <nav>
-                <ul>
+                <ul id="menu">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="cv.html">My CV</a></li>
                     <li><a href="interests.html">My interests</a></li>
@@ -83,6 +83,32 @@
                 and the team spirit between the characters. It is the perfect film to relax with friends.
             </p>
         </div>
+        <!-- Tableau récapitulatif : 3 lignes (en-tête + 2 lignes) et 4 colonnes -->
+        <table>
+            <caption>Summary of my favourite books and films</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Type</th>
+                    <th scope="col">Titles</th>
+                    <th scope="col">Authors / directors</th>
+                    <th scope="col">Years</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Books</th>
+                    <td>Divergent<br>Tell No One</td>
+                    <td>Veronica Roth<br>Harlan Coben</td>
+                    <td>2011<br>2001</td>
+                </tr>
+                <tr>
+                    <th scope="row">Films</th>
+                    <td>Interstellar<br>Fast Five</td>
+                    <td>Christopher Nolan<br>Justin Lin</td>
+                    <td>2014<br>2011</td>
+                </tr>
+            </tbody>
+        </table>
     </main>
 
     <footer>
@@ -91,6 +117,8 @@
             Fast Five poster from Wikipedia (&copy; Universal Pictures).
         </p>
         <p>&copy; 2026 Mathieu Chapron - SAE 14, BUT R&amp;T, IUT de Vélizy</p>
+        <!-- Lien d'ancre pour revenir en haut de la page -->
+        <p><a href="#top">Back to top</a></p>
     </footer>
 </body>
 </html>

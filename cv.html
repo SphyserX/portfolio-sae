@@ -9,12 +9,12 @@
 </head>
 <body>
     <!-- En-tête et menu : identiques sur toutes les pages -->
-    <header>
+    <header id="top">
         <div class="container">
             <h1>Mathieu Chapron</h1>
             <p>First-year student in Networks and Telecommunications</p>
             <nav>
-                <ul>
+                <ul id="menu">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="cv.html" class="active">My CV</a></li>
                     <li><a href="interests.html">My interests</a></li>
@@ -41,6 +41,8 @@
 
             <!-- Colonne de gauche -->
             <div>
+                <!-- Photo de profil -->
+                <img class="profile" src="images/profile.svg" alt="Default profile picture: grey silhouette of a person" width="150" height="150">
                 <section>
                     <h3>Personal details</h3>
                     <ul>
@@ -141,6 +143,8 @@
 
     <footer>
         <p>&copy; 2026 Mathieu Chapron - SAE 14, BUT R&amp;T, IUT de Vélizy</p>
+        <!-- Lien d'ancre pour revenir en haut de la page -->
+        <p><a href="#top">Back to top</a></p>
     </footer>
 </body>
 </html>
