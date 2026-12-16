@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mathieu Chapron - My town</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <script defer src="https://stats.mctechweb.fr/m.js" data-website-id="d2b05bfd-096a-4dcc-b254-f6449d0ecd71"></script>
+</head>
+<body>
+    <!-- header + menu, pareil sur tt les pages -->
+    <header id="top">
+        <div class="centre">
+            <h1><img class="logo" src="images/logo.svg" alt="" width="56" height="56"> Mathieu Chapron</h1>
+            <p>First-year student in Networks and Telecommunications</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cv.html">My CV</a></li>
+                    <li><a href="interests.html">My interests</a></li>
+                    <li><a href="books_film.html">Books &amp; films</a></li>
+                    <li><a href="town.html" class="active">My town</a></li>
+                    <li><a href="iut.html">The IUT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="centre">
+        <h2>An introduction to my town: Bourges</h2>
+        <p>
+            I come from Bourges, a town of about 64,000 inhabitants in the centre of France.
+            Listen to my short audio presentation (less than 2 minutes):
+        </p>
+
+        <!-- audio -->
+        <audio controls preload="metadata">
+            <source src="audio/town.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+            You can <a href="audio/town.mp3">download the audio file</a> instead.
+        </audio>
+
+        <h3>The cathedral</h3>
+        <p>
+            The most famous monument of Bourges is the Saint-Étienne cathedral. It has been on the
+            UNESCO World Heritage list since 1992. <strong>Click on the different parts of the picture</strong>
+            to learn more about them.
+        </p>
+
+        <!-- image cliquable (map + area)-->
+        <div class="cathedrale">
+            <img src="images/cathedral.jpg" alt="West front of Bourges cathedral with its five portals"
+                 width="720" height="389" usemap="#carte-cathedrale">
+        </div>
+        <map name="carte-cathedrale">
+            <!-- zone 1 rosace -->
+            <area shape="circle" coords="364,122,30"
+                  href="https://en.wikipedia.org/wiki/Rose_window" target="_blank" alt="The rose window">
+            <!--zone 2 portial du milieu-->
+            <area shape="rect" coords="255,161,473,371"
+                  href="https://en.wikipedia.org/wiki/Last_Judgment" target="_blank" alt="The central portal of the Last Judgement">
+            <!-- zone 3 tour nord-->
+            <area shape="rect" coords="0,0,120,128"
+                  href="https://en.wikipedia.org/wiki/Bourges_Cathedral" target="_blank" alt="The north tower">
+            <!-- zone 4 tour sud -->
+            <area shape="rect" coords="585,0,720,150"
+                  href="https://en.wikipedia.org/wiki/Bourges_Cathedral" target="_blank" alt="The south tower">
+            <!--zone 5 portails cotes -->
+            <area shape="rect" coords="0,190,250,371"
+                  href="https://en.wikipedia.org/wiki/Gothic_architecture" target="_blank" alt="The side portals, in Gothic style">
+        </map>
+
+        <h3>Other places to visit</h3>
+        <ul>
+            <li>The <strong>Palais Jacques-Cœur</strong>, a beautiful medieval palace.</li>
+            <li>The <strong>Marais de Bourges</strong>, gardens on the water, perfect for a walk or a bike ride.</li>
+            <li>The <strong>Printemps de Bourges</strong>, a famous music festival every April.</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>Photo of the cathedral: Benjamin Smith, Wikimedia Commons, licence CC BY-SA 4.0.</p>
+        <p>&copy; 2026 Mathieu Chapron - SAE 14, BUT R&amp;T, IUT de Vélizy</p>
+        <!-- retour en haut -->
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+</body>
+</html>

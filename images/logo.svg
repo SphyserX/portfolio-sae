@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Logo MC : carré bleu cadré en blanc, M blanc et C orange, centrés -->
+  <rect x="2.5" y="2.5" width="95" height="95" rx="20" fill="#031975" stroke="#ffffff" stroke-width="3"/>
+  <g transform="translate(-3.5 0)" fill="none" stroke-width="7" stroke-linejoin="round">
+    <path d="M20 70 V30 L32.5 52 L45 30 V70" stroke="#ffffff"/>
+    <path d="M87.1 39.4 A16.5 16.5 0 1 0 87.1 60.6" stroke="#e8a33d" stroke-linecap="round"/>
+  </g>
+</svg>

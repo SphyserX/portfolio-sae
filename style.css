@@ -1,0 +1,261 @@
+/* css commun a tt les pages - SAE 14 */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #222222;
+    margin: 0;
+}
+
+/* bloc au mliieu */
+.centre {
+    width: 900px;
+    margin: 0 auto;
+}
+
+/* header*/
+header {
+    background-color: #031975;
+    color: white;
+    padding: 15px 0;
+}
+
+header p {
+    color: #cfdbe6;
+}
+
+.logo {
+    vertical-align: middle;
+    margin-right: 14px;
+}
+
+/* menu */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 15px;
+}
+
+/* boutons du menu (button-53) trouvé sur un site */
+nav a {
+    display: inline-block;
+    position: relative; /* pour le after */
+    background-color: white;
+    color: #031975;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 6px 16px;
+    margin: 6px 4px;
+    transform: rotate(-2deg);
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+nav a::after {
+    content: ''; /* sinon ca s'affiche pas */
+    position: absolute;
+    border: 1px solid white;
+    bottom: 4px;
+    left: 4px;
+    width: calc(100% - 1px);
+    height: calc(100% - 1px);
+}
+
+nav a:hover::after {
+    bottom: 2px;
+    left: 2px;
+}
+
+nav a:hover {
+    background-color: #cfdbe6;
+}
+
+nav a:active {
+    transform: rotate(-2deg) scale(0.95);
+}
+
+/* navigation clavier */
+nav a:focus {
+    outline: 3px solid #e8a33d;
+    outline-offset: 3px;
+}
+
+/* page ou on est */
+nav a.active {
+    background-color: #e8a33d;
+    color: black;
+}
+
+/* contenu */
+main {
+    background-color: white;
+    padding: 10px 30px 20px 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #1f3b57;
+    border-bottom: 2px solid #e8a33d;
+}
+
+h3 {
+    color: #35587a;
+}
+
+figure {
+    margin: 0 0 20px 0;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+img, video, iframe {
+    max-width: 100%;
+}
+
+iframe {
+    display: block;
+    margin-bottom: 20px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #555555;
+    padding-bottom: 20px;
+}
+
+/* livres + films */
+.livre {
+    overflow: hidden; /* sinon le livre dapres remonte */
+    margin-bottom: 20px;
+}
+
+.livre img {
+    float: left;
+    width: 150px;
+    margin-right: 20px;
+    border-radius: 8px;
+}
+
+.livre p {
+    overflow: hidden;
+}
+
+/* photo saut */
+.saut {
+    width: 300px;
+    margin: 0 auto 20px auto;
+}
+
+.saut img {
+    width: 100%;
+    border: 3px solid #031975;
+    border-radius: 8px;
+}
+
+.saut figcaption {
+    text-align: center;
+}
+
+/* image cliquable, si on la retrecit les area sont decalées donc scroll */
+.cathedrale {
+    overflow-x: auto;
+}
+
+.cathedrale img {
+    display: block;
+    margin: 0 auto;
+    max-width: none;
+}
+
+/* CV : 2 colonens */
+.colonnes {
+    display: flex;
+    gap: 40px;
+}
+
+.colonnes > div:first-child {
+    width: 33%;
+}
+
+.colonnes > div:last-child {
+    width: 67%;
+}
+
+.colonnes h3 {
+    border-bottom: 3px solid #e8a33d;
+    text-transform: uppercase;
+}
+
+.photo {
+    display: block;
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+/* poste / diplome */
+.poste {
+    border-bottom: 1px solid #dddddd;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.date {
+    font-weight: bold;
+    color: #a35f00;
+}
+
+/* compétences et interets */
+ul.tags {
+    list-style: none;
+    padding-left: 0;
+}
+
+.tags li {
+    display: inline-block;
+    background-color: #031975;
+    color: white;
+    padding: 5px 10px;
+    margin: 0 5px 8px 0;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* telephone */
+@media (max-width: 950px) {
+    .centre {
+        width: auto;
+        margin: 0 10px;
+    }
+
+    main {
+        padding: 10px 15px;
+    }
+
+    .livre img {
+        float: none;
+        display: block;
+        margin: 0 auto 10px auto;
+    }
+
+    .colonnes {
+        display: block;
+    }
+
+    .colonnes > div:first-child,
+    .colonnes > div:last-child {
+        width: auto;
+    }
+}
